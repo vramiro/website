@@ -1,8 +1,6 @@
-# Base code for victor.cl
+# victor.cl / vramiro.github.io
 
-- Checkout this repo
-- Change the code
-- Build locally the website with `bundle exec jekyll build`
-- Commit all changes
-- Copy all `_site/*` contents into another repository which will serve the webpage in githubs pages (`something.github.io`)
-- Commit changes in the second repository into the `gh-pages` branch
+Plain static site: `index.html`, `style.css`, `img/`. No build step.
+
+- Preview: open `index.html`, or `python3 -m http.server`.
+- Deploy: GitHub Pages, "Deploy from a branch" → `master` / `(root)`. `.nojekyll` disables Pages' Jekyll processing.
